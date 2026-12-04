@@ -1,0 +1,10 @@
+* { box-sizing: border-box; }
+body { font-family: Verdana, sans-serif; max-width: 900px; margin: auto; padding: 16px; background: #f4f8f1; }
+form { display: flex; flex-wrap: wrap; gap: 8px; }
+input, button { padding: 10px; border-radius: 6px; border: 1px solid #9bb08f; font-size: 1rem; }
+input { flex: 1 1 200px; }
+button { background: #2f6b3a; color: white; cursor: pointer; }
+#results { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
+article { background: white; padding: 10px; border-radius: 8px; overflow-wrap: anywhere; }
+img { width: 100%; border-radius: 6px; }
+details { margin: 8px 0; }
